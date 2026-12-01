@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Apex Calc</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_converter">Converter</string>
+    <string name="nav_about">About Us</string>
+
+    <!-- Top Bar & Controls -->
+    <string name="brand_badge">APEX</string>
+    <string name="mode_deg">DEG</string>
+    <string name="mode_rad">RAD</string>
+    <string name="cd_toggle_scientific">Toggle scientific keypad</string>
+    <string name="cd_open_history">Open calculation history</string>
+    <string name="cd_toggle_theme">Switch theme mode</string>
+    <string name="cd_backspace">Delete last character</string>
+    <string name="cd_copy_result">Copy result</string>
+    <string name="cd_swap_units">Swap units</string>
+
+    <!-- Display & Errors -->
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error_domain">Math domain error</string>
+    <string name="error_syntax">Invalid expression</string>
+    <string name="error_overflow">Value out of range</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <!-- History Sheet -->
+    <string name="history_title">Calculation History</string>
+    <string name="history_clear_all">Clear All</string>
+    <string name="history_empty_title">No Calculations Yet</string>
+    <string name="history_empty_subtitle">Your completed equations will appear here for quick reuse.</string>
+    <string name="history_tap_hint">Tap an item to insert</string>
+
+    <!-- Converter -->
+    <string name="converter_title">Unit Converter</string>
+    <string name="converter_from">From</string>
+    <string name="converter_to">To</string>
+
+    <!-- About Us -->
+    <string name="about_title">About Us</string>
+    <string name="about_version">Version 1.0.0</string>
+    <string name="about_tagline">Precision Scientific Calculator &amp; Unit Suite</string>
+    <string name="about_developer_section">Developer Contact</string>
+    <string name="about_developer_name">Iqbal Azad</string>
+    <string name="about_developer_role">Android Developer &amp; UI Architect</string>
+    <string name="about_mobile_label">Mobile Number</string>
+    <string name="about_mobile_value">0706396372</string>
+    <string name="about_email_label">Email Address</string>
+    <string name="about_email_value">iqbalazad1111@gmail.com</string>
+    <string name="about_call_action">Call</string>
+    <string name="about_email_action">Email</string>
+    <string name="about_copy_action">Copy</string>
+    <string name="about_preferences_section">Calculator Preferences</string>
+    <string name="about_haptics_title">Tactile Key Haptics</string>
+    <string name="about_haptics_subtitle">Subtle vibration feedback on keypad press</string>
+    <string name="about_theme_title">Appearance</string>
+    <string name="about_architecture_title">Built for Precision &amp; Open Source</string>
+    <string name="about_architecture_body">Engineered with Kotlin, Jetpack Compose Material 3, BigDecimal decimal-exact arithmetic, and DataStore persistence. Clean MVVM architecture structured for seamless GitHub publishing.</string>
+    <string name="cd_developer_emblem">Apex Calc studio emblem</string>
+    <string name="no_dialer_app">No phone app available to dial</string>
+    <string name="no_email_app">No email app available to compose</string>
+</resources>

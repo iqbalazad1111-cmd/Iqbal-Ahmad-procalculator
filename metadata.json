@@ -1,0 +1,6 @@
+{
+  "name": "Apex Calc",
+  "description": "Precision scientific and standard Android calculator with live expression evaluation, persistent history, unit converter, and developer profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
